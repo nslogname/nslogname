@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-nslogname-181717?style=flat-square&logo=github)](https://github.com/nslogname)
 [![BarTidy](https://img.shields.io/badge/Featured-BarTidy%20for%20macOS-007AFF?style=flat-square&logo=apple)](https://github.com/nslogname/BarTidy)
+[![JetBrains Plugin](https://img.shields.io/jetbrains/plugin/v/29930.svg?style=flat-square&label=JetBrains%20Plugin&logo=jetbrains)](https://plugins.jetbrains.com/plugin/29930-foldable-project-view-fix)
 [![Homebrew Tap](https://img.shields.io/badge/Homebrew-nslogname%2Ftap-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/nslogname/homebrew-tap)
 
 [English](#-about-me) · [简体中文](#-关于我) · [Tech Stack](#%EF%B8%8F-tech-stack--技术栈) · [Open Source](#-featured-open-source--开源项目)
@@ -74,7 +75,7 @@
 | :--- | :--- | :--- |
 | [**BarTidy**](https://github.com/nslogname/BarTidy) | Lightweight macOS menu bar manager with a Self-Healing Watchdog, zero-flicker draft layout editor, and Apple-style popup bar.<br>轻量开源 macOS 菜单栏管理器，内置防丢图标自愈引擎、零闪烁草稿布局编辑器与苹果风二级悬浮条。 | `Swift` · `SwiftUI` · `AppKit` |
 | [**jdk-manager**](https://github.com/nslogname/jdk-manager) | Lightweight desktop JDK version manager with a native Rust shim (`.jdkrc` per-project switching, multi-vendor downloads, system tray).<br>轻量桌面端 JDK 版本管理器，内置原生 Rust Shim，支持多发行版下载与 `.jdkrc` 项目级自动切换。 | `Tauri v2` · `Rust` · `React` |
-| [**intellij-foldable-project-view**](https://github.com/nslogname/intellij-foldable-project-view) | Maintained IntelliJ plugin (`2024.3`–`2026.3`) for folding noise, VCS-ignored (Git/Hg/SVN), and untracked files with zero-flicker refresh.<br>持续维护的 IntelliJ 项目视图折叠插件，原生支持 Git / Mercurial / SVN 忽略规则与零闪动刷新。 | `Kotlin` · `IntelliJ Platform` |
+| [**intellij-foldable-project-view**](https://github.com/nslogname/intellij-foldable-project-view) | Maintained IntelliJ plugin (`2024.3`–`2026.3`) for folding noise, VCS-ignored (Git/Hg/SVN), and untracked files with zero-flicker refresh ([JetBrains Marketplace](https://plugins.jetbrains.com/plugin/29930-foldable-project-view-fix)).<br>持续维护的 IntelliJ 项目视图折叠插件，原生支持 Git / Mercurial / SVN 忽略规则与零闪动刷新（已上架 [JetBrains 插件市场](https://plugins.jetbrains.com/plugin/29930-foldable-project-view-fix)）。 | `Kotlin` · `IntelliJ Platform` |
 | [**homebrew-tap**](https://github.com/nslogname/homebrew-tap) | Official Homebrew Cask tap (`brew install --cask --no-quarantine nslogname/tap/bartidy`).<br>BarTidy 及相关 macOS 工具的 Homebrew Cask 官方仓库。 | `Ruby` · `Homebrew` |
 
 ---
